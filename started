@@ -1,0 +1,21 @@
+Guys, we're officially starting the project workflow on GitHub.
+
+Each member has an assigned part of the project and should work on their own branch.
+
+**Our branches:**
+- Ibrahim: `feature/data-sources`
+- Ahmed: `feature/graph-routing`
+- Mohammed: `feature/rag-retrieval`
+- Seif: `feature/ui-evaluation`
+
+**Important workflow rules:**
+1. Never make changes directly to `main`.
+2. Always work on your assigned branch.
+3. Keep your work limited to your assigned responsibilities.
+4. Commit your changes with clear and meaningful messages.
+5. Once your part is ready, open a Pull Request targeting `main`.
+6. Don't merge your own Pull Request. Wait for another team member to review it.
+
+We'll use Pull Requests to review everyone's work and keep the main branch stable.
+
+Let's get started!
