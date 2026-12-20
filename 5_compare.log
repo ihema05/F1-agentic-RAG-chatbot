@@ -1,0 +1,51 @@
+
+===== 5_compare started 2026-12-20 07:55:24 (log: peft\logs\5_compare.log) =====
+
+==============================================================================
+  Step 5/5  Base vs fine-tuned on the held-out split
+==============================================================================
+
+--- qwen2.5:3b on 13 validation examples ---
+  [  1/13] format BAD rougeL 0.51  1.6s
+  [  2/13] format OK  rougeL 0.61  1.1s
+  [  3/13] format BAD rougeL 0.47  4.0s
+  [  4/13] format OK  rougeL 1.00  0.5s
+  [  5/13] format OK  rougeL 0.73  1.4s
+  [  6/13] format OK  rougeL 1.00  0.6s
+  [  7/13] format OK  rougeL 0.00  0.9s
+  [  8/13] format OK  rougeL 0.28  4.3s
+  [  9/13] format OK  rougeL 0.45  1.4s
+  [ 10/13] format BAD rougeL 0.25  2.0s
+  [ 11/13] format BAD rougeL 0.20  2.2s
+  [ 12/13] format OK  rougeL 1.00  0.7s
+  [ 13/13] format OK  rougeL 1.00  0.6s
+
+--- jarvis-f1 on 13 validation examples ---
+  [  1/13] format OK  rougeL 0.45  5.4s
+  [  2/13] format OK  rougeL 0.35  5.7s
+  [  3/13] format OK  rougeL 0.56  5.6s
+  [  4/13] format OK  rougeL 1.00  1.2s
+  [  5/13] format OK  rougeL 0.79  2.0s
+  [  6/13] format OK  rougeL 1.00  1.1s
+  [  7/13] format OK  rougeL 0.00  1.5s
+  [  8/13] format OK  rougeL 0.43  6.3s
+  [  9/13] format OK  rougeL 0.55  3.5s
+  [ 10/13] format OK  rougeL 0.96  1.7s
+  [ 11/13] format OK  rougeL 0.53  1.9s
+  [ 12/13] format OK  rougeL 1.00  1.2s
+  [ 13/13] format OK  rougeL 1.00  1.1s
+
+# PEFT comparison: base vs fine-tuned generator
+
+Held-out examples: 13 (never seen in training). Reference = Groq teacher answer.
+
+| Model | Format OK | Valid citations | Abstention agreement | ROUGE-L F1 | Sec / answer |
+|---|---|---|---|---|---|
+| `qwen2.5:3b` | 69% | 46% | 92% | 0.577 | 1.6 |
+| `jarvis-f1` | 100% | 77% | 92% | 0.663 | 2.9 |
+
+Training: `{   "base_model": "Qwen/Qwen2.5-3B-Instruct",   "rank": 16,   "alpha": 32,   "dropout": 0.05,   "lr": 0.0002,   "epochs": 3,   "train_examples": 115,   "val_examples": 11,   "max_len": 2048,   "val_loss_before": 0.9537,   "best_val_loss": 0.5011,   "oom_skipped": 0,   "peak_vram_gb": 3.13,   "minutes": 36.9,   "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU" }`
+
+==============================================================================
+  Step 5 done: C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\output\comparison.md
+==============================================================================

@@ -1,0 +1,218 @@
+
+===== 3_train_lora started 2026-12-20 05:32:00 (log: peft\logs\3_train_lora.log) =====
+
+==============================================================================
+  Step 3/5  QLoRA fine-tuning of Qwen/Qwen2.5-3B-Instruct
+==============================================================================
+W1220 05:32:09.495000 22500 .venv\Lib\site-packages\torch\utils\flop_counter.py:113] triton not found; flop counting will not work for triton kernels
+GPU: NVIDIA GeForce RTX 3050 Laptop GPU, 4.0 GB | torch 2.14.1+cu130
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+train: 115 examples (skipped 9 longer than 2048 tokens), tokens median 1331, max 2013
+val: 11 examples (skipped 2 longer than 2048 tokens), tokens median 1285, max 1798
+Loading Qwen/Qwen2.5-3B-Instruct in 4-bit NF4 (first run downloads it from Hugging Face)...
+Loading weights:   0%|                                                                         | 0/434 [00:00<?, ?it/s]Loading weights:   0%|▏                                                                | 1/434 [00:01<09:12,  1.28s/it]Loading weights:   1%|▍                                                                | 3/434 [00:01<03:06,  2.32it/s]Loading weights:   1%|▌                                                                | 4/434 [00:01<02:17,  3.13it/s]Loading weights:   1%|▋                                                                | 5/434 [00:01<01:46,  4.03it/s]Loading weights:   3%|██▏                                                             | 15/434 [00:01<00:23, 18.08it/s]Loading weights:   4%|██▋                                                             | 18/434 [00:02<00:24, 17.29it/s]Loading weights:   6%|███▉                                                            | 27/434 [00:02<00:13, 29.29it/s]Loading weights:   7%|████▋                                                           | 32/434 [00:02<00:13, 30.36it/s]Loading weights:   9%|█████▉                                                          | 40/434 [00:02<00:10, 36.14it/s]Loading weights:  12%|███████▌                                                        | 51/434 [00:02<00:07, 49.04it/s]Loading weights:  13%|████████▍                                                       | 57/434 [00:02<00:07, 51.37it/s]Loading weights:  15%|█████████▍                                                      | 64/434 [00:02<00:06, 55.35it/s]Loading weights:  17%|███████████                                                     | 75/434 [00:02<00:05, 66.79it/s]Loading weights:  19%|████████████▏                                                   | 83/434 [00:03<00:05, 68.14it/s]Loading weights:  21%|█████████████▍                                                  | 91/434 [00:03<00:05, 66.68it/s]Loading weights:  23%|██████████████▌                                                | 100/434 [00:03<00:04, 70.79it/s]Loading weights:  26%|████████████████                                               | 111/434 [00:03<00:04, 79.54it/s]Loading weights:  28%|█████████████████▍                                             | 120/434 [00:03<00:03, 81.61it/s]Loading weights:  30%|██████████████████▋                                            | 129/434 [00:03<00:04, 66.08it/s]Loading weights:  32%|███████████████████▉                                           | 137/434 [00:03<00:05, 58.35it/s]Loading weights:  34%|█████████████████████▍                                         | 148/434 [00:04<00:04, 61.75it/s]Loading weights:  37%|███████████████████████                                        | 159/434 [00:04<00:04, 64.16it/s]Loading weights:  38%|████████████████████████                                       | 166/434 [00:04<00:04, 58.97it/s]Loading weights:  40%|█████████████████████████                                      | 173/434 [00:04<00:05, 48.72it/s]Loading weights:  42%|██████████████████████████▌                                    | 183/434 [00:04<00:04, 58.25it/s]Loading weights:  44%|███████████████████████████▌                                   | 190/434 [00:04<00:04, 54.06it/s]Loading weights:  45%|████████████████████████████▍                                  | 196/434 [00:05<00:04, 49.78it/s]Loading weights:  48%|██████████████████████████████                                 | 207/434 [00:05<00:04, 55.41it/s]Loading weights:  49%|██████████████████████████████▉                                | 213/434 [00:05<00:04, 50.79it/s]Loading weights:  51%|███████████████████████████████▉                               | 220/434 [00:05<00:04, 48.94it/s]Loading weights:  53%|█████████████████████████████████                              | 228/434 [00:05<00:03, 55.66it/s]Loading weights:  54%|█████████████████████████████████▉                             | 234/434 [00:05<00:04, 43.42it/s]Loading weights:  56%|███████████████████████████████████▍                           | 244/434 [00:05<00:03, 48.52it/s]Loading weights:  59%|█████████████████████████████████████                          | 255/434 [00:06<00:03, 53.09it/s]Loading weights:  60%|█████████████████████████████████████▉                         | 261/434 [00:06<00:03, 49.28it/s]Loading weights:  62%|██████████████████████████████████████▉                        | 268/434 [00:06<00:03, 47.73it/s]Loading weights:  64%|████████████████████████████████████████▌                      | 279/434 [00:06<00:02, 53.55it/s]Loading weights:  66%|█████████████████████████████████████████▎                     | 285/434 [00:06<00:03, 49.02it/s]Loading weights:  67%|██████████████████████████████████████████▏                    | 291/434 [00:06<00:02, 49.83it/s]Loading weights:  68%|███████████████████████████████████████████                    | 297/434 [00:07<00:03, 43.84it/s]Loading weights:  70%|███████████████████████████████████████████▉                   | 303/434 [00:07<00:02, 47.19it/s]Loading weights:  71%|████████████████████████████████████████████▋                  | 308/434 [00:07<00:03, 40.81it/s]Loading weights:  73%|█████████████████████████████████████████████▋                 | 315/434 [00:07<00:02, 43.59it/s]Loading weights:  74%|██████████████████████████████████████████████▍                | 320/434 [00:07<00:03, 36.11it/s]Loading weights:  75%|███████████████████████████████████████████████▍               | 327/434 [00:07<00:02, 41.29it/s]Loading weights:  76%|████████████████████████████████████████████████▏              | 332/434 [00:07<00:02, 37.28it/s]Loading weights:  78%|█████████████████████████████████████████████████▏             | 339/434 [00:08<00:02, 42.30it/s]Loading weights:  79%|█████████████████████████████████████████████████▉             | 344/434 [00:08<00:02, 37.55it/s]Loading weights:  81%|██████████████████████████████████████████████████▉            | 351/434 [00:08<00:01, 42.12it/s]Loading weights:  82%|███████████████████████████████████████████████████▋           | 356/434 [00:08<00:02, 37.72it/s]Loading weights:  84%|████████████████████████████████████████████████████▋          | 363/434 [00:08<00:01, 43.28it/s]Loading weights:  85%|█████████████████████████████████████████████████████▍         | 368/434 [00:08<00:01, 39.60it/s]Loading weights:  86%|██████████████████████████████████████████████████████▍        | 375/434 [00:08<00:01, 45.07it/s]Loading weights:  88%|███████████████████████████████████████████████████████▏       | 380/434 [00:09<00:01, 39.70it/s]Loading weights:  89%|████████████████████████████████████████████████████████▏      | 387/434 [00:09<00:01, 44.84it/s]Loading weights:  90%|████████████████████████████████████████████████████████▉      | 392/434 [00:09<00:01, 39.77it/s]Loading weights:  92%|█████████████████████████████████████████████████████████▉     | 399/434 [00:09<00:00, 44.75it/s]Loading weights:  93%|██████████████████████████████████████████████████████████▋    | 404/434 [00:09<00:00, 37.21it/s]Loading weights:  95%|███████████████████████████████████████████████████████████▋   | 411/434 [00:09<00:00, 41.09it/s]Loading weights:  96%|████████████████████████████████████████████████████████████▍  | 416/434 [00:10<00:00, 35.15it/s]Loading weights:  97%|█████████████████████████████████████████████████████████████▍ | 423/434 [00:10<00:00, 40.47it/s]Loading weights:  99%|██████████████████████████████████████████████████████████████▏| 428/434 [00:10<00:00, 37.44it/s]Loading weights: 100%|███████████████████████████████████████████████████████████████| 434/434 [00:10<00:00, 41.75it/s]
+metadata.json:   0%|                                                                       | 0.00/1.88k [00:00<?, ?B/s]metadata.json: 100%|██████████████████████████████████████████████████████████████| 1.88k/1.88k [00:00<00:00, 6.44MB/s]
+C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\.venv\Lib\site-packages\huggingface_hub\file_download.py:153: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\ibrahim kamal\.cache\huggingface\hub\kernels--kernels-community--liger-kernels. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+Downloading bytes:                                                                                 |  0.00B            
+Reconstructing (incomplete total...): |                                                   |  0.00B /  0.00B            [A
+
+Fetching 21 files:   0%|                                                                        | 0/21 [00:00<?, ?it/s][A[A
+Reconstructing (incomplete total...):   0%|                                               |  0.00B /   188B            [A
+Reconstructing (incomplete total...): 100%|███████████████████████████████████████████████|   188B /   188B            [ADownloading bytes: ████████████████████████████████████████████████████████████████████████████████|   188B            
+
+Fetching 21 files:   5%|███                                                             | 1/21 [00:00<00:03,  5.49it/s][A[A
+Reconstructing (incomplete total...):  14%|██████▌                                        |   188B / 1.34kB            [A
+Reconstructing (incomplete total...):   5%|██▎                                            | 1.34kB / 26.7kB            [A
+Reconstructing (incomplete total...):  70%|████████████████████████████████▉              | 26.7kB / 38.1kB            [A
+Reconstructing (incomplete total...):  65%|██████████████████████████████▎                | 38.1kB / 59.1kB            [A
+Reconstructing (incomplete total...):  91%|██████████████████████████████████████████▉    | 59.1kB / 64.6kB            [A
+Reconstructing (incomplete total...): 100%|███████████████████████████████████████████████| 64.6kB / 64.6kB            [ADownloading bytes: ████████████████████████████████████████████████████████████████████████████████| 64.6kB            
+
+Fetching 21 files:  33%|█████████████████████▎                                          | 7/21 [00:00<00:00, 28.63it/s][A[A
+Reconstructing (incomplete total...):  88%|█████████████████████████████████████████▎     | 64.6kB / 73.4kB            [A
+Reconstructing (incomplete total...):  87%|████████████████████████████████████████▉      | 73.4kB / 84.3kB            [A
+Reconstructing (incomplete total...):  88%|█████████████████████████████████████████▍     | 84.3kB / 95.5kB            [A
+Reconstructing (incomplete total...):  90%|██████████████████████████████████████████     | 95.5kB /  107kB            [A
+Reconstructing (incomplete total...): 100%|███████████████████████████████████████████████|  107kB /  107kB            [ADownloading bytes: ████████████████████████████████████████████████████████████████████████████████|  107kB            
+
+Fetching 21 files:  52%|█████████████████████████████████                              | 11/21 [00:00<00:00, 28.22it/s][A[A
+Reconstructing (incomplete total...):  92%|███████████████████████████████████████████▍   |  107kB /  115kB            [A
+Reconstructing (incomplete total...):  84%|███████████████████████████████████████▍       |  115kB /  138kB            [A
+Reconstructing (incomplete total...):  94%|████████████████████████████████████████████   |  138kB /  147kB            [A
+Reconstructing (incomplete total...): 100%|███████████████████████████████████████████████|  147kB /  147kB            [ADownloading bytes: ████████████████████████████████████████████████████████████████████████████████|  147kB            
+Reconstructing (incomplete total...):  96%|█████████████████████████████████████████████  |  147kB /  153kB            [A
+
+Fetching 21 files:  71%|█████████████████████████████████████████████                  | 15/21 [00:00<00:00, 28.14it/s][A[A
+Reconstructing (incomplete total...):  90%|██████████████████████████████████████████▎    |  153kB /  170kB            [A
+Reconstructing (incomplete total...):  97%|█████████████████████████████████████████████▌ |  170kB /  175kB            [A
+Reconstructing (incomplete total...):  96%|█████████████████████████████████████████████▏ |  175kB /  182kB            [A
+Reconstructing (incomplete total...):  97%|█████████████████████████████████████████████▍ |  182kB /  188kB            [A
+Reconstructing (incomplete total...): 100%|███████████████████████████████████████████████|  188kB /  188kB            [ADownloading bytes: ████████████████████████████████████████████████████████████████████████████████|  188kB            
+Reconstructing (incomplete total...):  98%|█████████████████████████████████████████████▉ |  188kB /  193kB            [A
+
+Fetching 21 files:  95%|████████████████████████████████████████████████████████████   | 20/21 [00:01<00:00, 13.54it/s][A[A
+Reconstructing (incomplete total...):  96%|█████████████████████████████████████████████▎ |  193kB /  200kB            [AFetching 21 files: 100%|███████████████████████████████████████████████████████████████| 21/21 [00:01<00:00, 16.78it/s]
+Download complete: ████████████████████████████████████████████████████████████████████████████████|  200kB            
+Reconstruction complete: 100%|████████████████████████████████████████████████████████████|  200kB /  200kB            [ATraceback (most recent call last):
+  File [35m"C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\train_lora.py"[0m, line [35m258[0m, in [35m<module>[0m
+    [31mmain[0m[1;31m()[0m
+    [31m~~~~[0m[1;31m^^[0m
+  File [35m"C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\train_lora.py"[0m, line [35m108[0m, in [35mmain[0m
+    model = AutoModelForCausalLM.from_pretrained(args.model, quantization_config=bnb_cfg, dtype=dtype,
+                                                 device_map={"": 0}, low_cpu_mem_usage=True)
+  File [35m"C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\.venv\Lib\site-packages\transformers\models\auto\auto_factory.py"[0m, line [35m471[0m, in [35mfrom_pretrained[0m
+    return [31mmodel_class.from_pretrained[0m[1;31m([0m
+           [31m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^[0m
+        [1;31mpretrained_model_name_or_path, *model_args, config=config, **hub_kwargs, **kwargs[0m
+        [1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+    [1;31m)[0m
+    [1;31m^[0m
+  File [35m"C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\.venv\Lib\site-packages\transformers\modeling_utils.py"[0m, line [35m4496[0m, in [35mfrom_pretrained[0m
+    [31mmodel.set_use_kernels[0m[1;31m(use_kernels, kernel_config, kernels_mode, device_map)[0m
+    [31m~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  File [35m"C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\.venv\Lib\site-packages\transformers\modeling_utils.py"[0m, line [35m3922[0m, in [35mset_use_kernels[0m
+    [31mkernelize[0m[1;31m(self, device_map=device_map)[0m
+    [31m~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  File [35m"C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\.venv\Lib\site-packages\transformers\utils\generic.py"[0m, line [35m341[0m, in [35mwrapper[0m
+    return fn(*args, **kwargs)
+  File [35m"C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\.venv\Lib\site-packages\transformers\integrations\hub_kernels.py"[0m, line [35m569[0m, in [35mkernelize[0m
+    [31m_kernels_kernelize[0m[1;31m(model, device=used_device, mode=used_mode, use_fallback=KernelizeFallback.ALL)[0m
+    [31m~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  File [35m"C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\.venv\Lib\site-packages\kernels\_internals\layer\kernelize.py"[0m, line [35m291[0m, in [35mkernelize[0m
+    [31mkernelize_layer[0m[1;31m([0m
+    [31m~~~~~~~~~~~~~~~[0m[1;31m^[0m
+        [1;31mmodule,[0m
+        [1;31m^^^^^^^[0m
+    ...<3 lines>...
+        [1;31mdevice_index=device_index,[0m
+        [1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+    [1;31m)[0m
+    [1;31m^[0m
+  File [35m"C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\.venv\Lib\site-packages\kernels\_internals\layer\layer.py"[0m, line [35m690[0m, in [35mkernelize_layer[0m
+    layer = _get_layer_memoize(repo, module_class)
+  File [35m"C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\.venv\Lib\site-packages\kernels\_internals\layer\layer.py"[0m, line [35m822[0m, in [35m_get_layer_memoize[0m
+    layer = repo.load()
+  File [35m"C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\.venv\Lib\site-packages\kernels\_internals\layer\layer.py"[0m, line [35m148[0m, in [35mload[0m
+    kernel = get_kernel(
+        self._repo_id,
+    ...<4 lines>...
+        check_arch=self._check_arch,
+    )
+  File [35m"C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\.venv\Lib\site-packages\kernels\_internals\load.py"[0m, line [35m194[0m, in [35mget_kernel[0m
+    return get_kernel_with_resolver(
+        api=api,
+    ...<4 lines>...
+        metadata_validator=AllMetadataValidator(validators=validators),
+    )
+  File [35m"C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\.venv\Lib\site-packages\kernels\_internals\load.py"[0m, line [35m123[0m, in [35mget_kernel_with_resolver[0m
+    return [31mtree_only_local.load[0m[1;31m()[0m
+           [31m~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^[0m
+  File [35m"C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\.venv\Lib\site-packages\kernels\_internals\deps.py"[0m, line [35m69[0m, in [35mload[0m
+    return _import_from_path(self.location.variant_path, repo_info=repo_info, deps=deps)
+  File [35m"C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\.venv\Lib\site-packages\kernels\_internals\importer.py"[0m, line [35m141[0m, in [35m_import_from_path[0m
+    module = _import_from_path_uncached(variant_path, metadata, deps, repo_info)
+  File [35m"C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\.venv\Lib\site-packages\kernels\_internals\importer.py"[0m, line [35m243[0m, in [35m_import_from_path_uncached[0m
+    [31mspec.loader.exec_module[0m[1;31m(module)[0m  # type: ignore
+    [31m~~~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^[0m
+  File [35m"<frozen importlib._bootstrap_external>"[0m, line [35m1027[0m, in [35mexec_module[0m
+  File [35m"<frozen importlib._bootstrap>"[0m, line [35m488[0m, in [35m_call_with_frames_removed[0m
+  File [35m"C:\Users\ibrahim kamal\.cache\huggingface\hub\kernels--kernels-community--liger-kernels\snapshots\41273ae11c72ca4b34262dfb68e8289e9f3b885e\build\torch-cuda\__init__.py"[0m, line [35m1[0m, in [35m<module>[0m
+    from . import layers
+  File [35m"C:\Users\ibrahim kamal\.cache\huggingface\hub\kernels--kernels-community--liger-kernels\snapshots\41273ae11c72ca4b34262dfb68e8289e9f3b885e\build\torch-cuda\layers.py"[0m, line [35m8[0m, in [35m<module>[0m
+    from .fused_linear_cross_entropy import LigerFusedLinearCrossEntropyFunction
+  File [35m"C:\Users\ibrahim kamal\.cache\huggingface\hub\kernels--kernels-community--liger-kernels\snapshots\41273ae11c72ca4b34262dfb68e8289e9f3b885e\build\torch-cuda\fused_linear_cross_entropy.py"[0m, line [35m2[0m, in [35m<module>[0m
+    import triton
+[1;35mModuleNotFoundError[0m: [35mNo module named 'triton'[0m
+while importing kernel 'liger-kernels', variant 'torch-cuda' (kernels-community/liger-kernels, revision: 41273ae11c72ca4b34262dfb68e8289e9f3b885e)
+[0mDownload complete: ████████████████████████████████████████████████████████████████████████████████|  200kB            
+Reconstruction complete: 100%|████████████████████████████████████████████████████████████|  200kB /  200kB            
+
+===== 3_train_lora started 2026-12-20 05:34:19 (log: peft\logs\3_train_lora.log) =====
+
+==============================================================================
+  Step 3/5  QLoRA fine-tuning of Qwen/Qwen2.5-3B-Instruct
+==============================================================================
+W1220 05:34:27.635000 21012 .venv\Lib\site-packages\torch\utils\flop_counter.py:113] triton not found; flop counting will not work for triton kernels
+GPU: NVIDIA GeForce RTX 3050 Laptop GPU, 4.0 GB | torch 2.14.1+cu130
+train: 115 examples (skipped 9 longer than 2048 tokens), tokens median 1331, max 2013
+val: 11 examples (skipped 2 longer than 2048 tokens), tokens median 1285, max 1798
+Loading Qwen/Qwen2.5-3B-Instruct in 4-bit NF4 (first run downloads it from Hugging Face)...
+Loading weights:   0%|                                                                         | 0/434 [00:00<?, ?it/s]Loading weights:   0%|▏                                                                | 1/434 [00:01<08:08,  1.13s/it]Loading weights:   1%|▍                                                                | 3/434 [00:01<02:26,  2.94it/s]Loading weights:   1%|▋                                                                | 5/434 [00:01<01:25,  5.00it/s]Loading weights:   3%|██▏                                                             | 15/434 [00:01<00:21, 19.71it/s]Loading weights:   5%|██▉                                                             | 20/434 [00:01<00:17, 23.11it/s]Loading weights:   6%|████▏                                                           | 28/434 [00:01<00:13, 30.14it/s]Loading weights:   9%|█████▊                                                          | 39/434 [00:01<00:09, 41.75it/s]Loading weights:  10%|██████▋                                                         | 45/434 [00:02<00:09, 41.68it/s]Loading weights:  12%|███████▋                                                        | 52/434 [00:02<00:08, 43.98it/s]Loading weights:  15%|█████████▎                                                      | 63/434 [00:02<00:06, 53.18it/s]Loading weights:  16%|██████████▏                                                     | 69/434 [00:02<00:07, 51.82it/s]Loading weights:  18%|███████████▏                                                    | 76/434 [00:02<00:06, 53.43it/s]Loading weights:  20%|████████████▊                                                   | 87/434 [00:02<00:05, 60.26it/s]Loading weights:  22%|█████████████▊                                                  | 94/434 [00:02<00:05, 58.04it/s]Loading weights:  23%|██████████████▌                                                | 100/434 [00:03<00:06, 53.45it/s]Loading weights:  26%|████████████████                                               | 111/434 [00:03<00:05, 60.43it/s]Loading weights:  27%|█████████████████▏                                             | 118/434 [00:03<00:05, 58.78it/s]Loading weights:  29%|██████████████████                                             | 124/434 [00:03<00:05, 54.65it/s]Loading weights:  31%|███████████████████▌                                           | 135/434 [00:03<00:05, 59.76it/s]Loading weights:  32%|████████████████████▍                                          | 141/434 [00:03<00:05, 55.32it/s]Loading weights:  34%|█████████████████████▍                                         | 148/434 [00:03<00:05, 53.29it/s]Loading weights:  37%|███████████████████████                                        | 159/434 [00:04<00:04, 58.90it/s]Loading weights:  38%|███████████████████████▉                                       | 165/434 [00:04<00:04, 53.96it/s]Loading weights:  40%|████████████████████████▉                                      | 172/434 [00:04<00:05, 52.32it/s]Loading weights:  42%|██████████████████████████▌                                    | 183/434 [00:04<00:04, 58.34it/s]Loading weights:  44%|███████████████████████████▍                                   | 189/434 [00:04<00:04, 54.35it/s]Loading weights:  45%|████████████████████████████▍                                  | 196/434 [00:04<00:04, 51.70it/s]Loading weights:  48%|██████████████████████████████                                 | 207/434 [00:04<00:03, 58.03it/s]Loading weights:  49%|██████████████████████████████▉                                | 213/434 [00:05<00:04, 54.05it/s]Loading weights:  51%|███████████████████████████████▉                               | 220/434 [00:05<00:04, 53.17it/s]Loading weights:  53%|█████████████████████████████████▌                             | 231/434 [00:05<00:03, 60.02it/s]Loading weights:  55%|██████████████████████████████████▍                            | 237/434 [00:05<00:03, 54.46it/s]Loading weights:  56%|███████████████████████████████████▍                           | 244/434 [00:05<00:03, 52.44it/s]Loading weights:  59%|█████████████████████████████████████                          | 255/434 [00:05<00:03, 58.44it/s]Loading weights:  60%|█████████████████████████████████████▉                         | 261/434 [00:05<00:03, 54.01it/s]Loading weights:  62%|██████████████████████████████████████▉                        | 268/434 [00:06<00:03, 50.33it/s]Loading weights:  63%|███████████████████████████████████████▉                       | 275/434 [00:06<00:02, 54.42it/s]Loading weights:  65%|████████████████████████████████████████▊                      | 281/434 [00:06<00:03, 42.15it/s]Loading weights:  67%|██████████████████████████████████████████▏                    | 291/434 [00:06<00:02, 53.01it/s]Loading weights:  69%|███████████████████████████████████████████▎                   | 298/434 [00:06<00:02, 48.44it/s]Loading weights:  70%|████████████████████████████████████████████▏                  | 304/434 [00:06<00:03, 41.06it/s]Loading weights:  71%|████████████████████████████████████████████▊                  | 309/434 [00:07<00:03, 40.94it/s]Loading weights:  73%|█████████████████████████████████████████████▋                 | 315/434 [00:07<00:02, 42.48it/s]Loading weights:  74%|██████████████████████████████████████████████▍                | 320/434 [00:07<00:02, 39.36it/s]Loading weights:  75%|███████████████████████████████████████████████▍               | 327/434 [00:07<00:02, 44.99it/s]Loading weights:  76%|████████████████████████████████████████████████▏              | 332/434 [00:07<00:02, 40.46it/s]Loading weights:  78%|█████████████████████████████████████████████████▏             | 339/434 [00:07<00:02, 46.54it/s]Loading weights:  79%|█████████████████████████████████████████████████▉             | 344/434 [00:07<00:02, 41.81it/s]Loading weights:  81%|██████████████████████████████████████████████████▉            | 351/434 [00:07<00:01, 47.33it/s]Loading weights:  82%|███████████████████████████████████████████████████▊           | 357/434 [00:08<00:01, 42.91it/s]Loading weights:  84%|████████████████████████████████████████████████████▊          | 364/434 [00:08<00:01, 42.29it/s]Loading weights:  85%|█████████████████████████████████████████████████████▊         | 371/434 [00:08<00:01, 48.00it/s]Loading weights:  87%|██████████████████████████████████████████████████████▋        | 377/434 [00:08<00:01, 38.32it/s]Loading weights:  89%|████████████████████████████████████████████████████████▏      | 387/434 [00:08<00:00, 49.62it/s]Loading weights:  91%|█████████████████████████████████████████████████████████      | 393/434 [00:08<00:00, 44.54it/s]Loading weights:  92%|█████████████████████████████████████████████████████████▉     | 399/434 [00:09<00:00, 46.76it/s]Loading weights:  93%|██████████████████████████████████████████████████████████▊    | 405/434 [00:09<00:00, 39.05it/s]Loading weights:  95%|███████████████████████████████████████████████████████████▋   | 411/434 [00:09<00:00, 41.56it/s]Loading weights:  96%|████████████████████████████████████████████████████████████▍  | 416/434 [00:09<00:00, 35.33it/s]Loading weights:  97%|█████████████████████████████████████████████████████████████▍ | 423/434 [00:09<00:00, 39.54it/s]Loading weights:  99%|██████████████████████████████████████████████████████████████▏| 428/434 [00:09<00:00, 35.05it/s]Loading weights: 100%|███████████████████████████████████████████████████████████████| 434/434 [00:09<00:00, 43.53it/s]
+C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\.venv\Lib\site-packages\transformers\modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+trainable params: 29,933,568 || all params: 3,115,872,256 || trainable%: 0.9607
+VRAM after loading: 2.03 GB
+
+Training: 115 examples x 3 epochs = 45 optimizer steps (effective batch 8), lr 0.0002, LoRA r=16 alpha=32
+Validation loss BEFORE fine-tuning: 0.9537
+step    1/45  epoch 0.07  train_loss 0.7764  lr 1.00e-04  peak VRAM 2.94 GB    0.5 min (ETA 20.1 min)
+step    2/45  epoch 0.13  train_loss 1.2807  lr 2.00e-04  peak VRAM 2.94 GB    1.0 min (ETA 21.4 min)
+step    3/45  epoch 0.20  train_loss 0.9401  lr 2.00e-04  peak VRAM 2.94 GB    1.6 min (ETA 22.6 min)
+step    4/45  epoch 0.27  train_loss 0.4605  lr 1.99e-04  peak VRAM 2.94 GB    2.2 min (ETA 22.1 min)
+step    5/45  epoch 0.33  train_loss 1.0606  lr 1.98e-04  peak VRAM 2.94 GB    2.6 min (ETA 21.2 min)
+step    6/45  epoch 0.40  train_loss 0.5600  lr 1.96e-04  peak VRAM 2.94 GB    3.3 min (ETA 21.5 min)
+step    7/45  epoch 0.47  train_loss 0.5868  lr 1.93e-04  peak VRAM 2.94 GB    3.9 min (ETA 21.4 min)
+step    8/45  epoch 0.53  train_loss 0.6933  lr 1.91e-04  peak VRAM 2.94 GB    4.7 min (ETA 21.6 min)
+step    9/45  epoch 0.60  train_loss 0.6281  lr 1.87e-04  peak VRAM 2.94 GB    5.5 min (ETA 22.0 min)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+step   10/45  epoch 0.67  train_loss 0.6135  lr 1.83e-04  peak VRAM 2.94 GB    6.3 min (ETA 22.0 min)  val_loss 0.6074  [saved best]
+step   11/45  epoch 0.73  train_loss 0.5740  lr 1.79e-04  peak VRAM 2.94 GB    7.5 min (ETA 23.3 min)
+step   12/45  epoch 0.80  train_loss 0.3535  lr 1.74e-04  peak VRAM 2.94 GB    8.4 min (ETA 23.0 min)
+step   13/45  epoch 0.87  train_loss 0.4340  lr 1.69e-04  peak VRAM 2.94 GB    9.2 min (ETA 22.7 min)
+step   14/45  epoch 0.93  train_loss 0.4147  lr 1.64e-04  peak VRAM 3.13 GB   10.1 min (ETA 22.4 min)
+step   15/45  epoch 1.00  train_loss 0.5807  lr 1.58e-04  peak VRAM 3.13 GB   11.0 min (ETA 21.9 min)
+step   16/45  epoch 1.07  train_loss 0.3744  lr 1.52e-04  peak VRAM 3.13 GB   11.8 min (ETA 21.4 min)
+step   17/45  epoch 1.13  train_loss 0.3543  lr 1.46e-04  peak VRAM 3.13 GB   12.7 min (ETA 21.0 min)
+step   18/45  epoch 1.20  train_loss 0.3896  lr 1.39e-04  peak VRAM 3.13 GB   13.5 min (ETA 20.3 min)
+step   19/45  epoch 1.27  train_loss 0.4598  lr 1.32e-04  peak VRAM 3.13 GB   14.2 min (ETA 19.5 min)
+step   20/45  epoch 1.33  train_loss 0.0753  lr 1.25e-04  peak VRAM 3.13 GB   15.0 min (ETA 18.7 min)  val_loss 0.5333  [saved best]
+step   21/45  epoch 1.40  train_loss 0.2936  lr 1.18e-04  peak VRAM 3.13 GB   16.2 min (ETA 18.5 min)
+step   22/45  epoch 1.47  train_loss 0.3263  lr 1.11e-04  peak VRAM 3.13 GB   17.0 min (ETA 17.7 min)
+step   23/45  epoch 1.53  train_loss 0.3618  lr 1.04e-04  peak VRAM 3.13 GB   17.9 min (ETA 17.1 min)
+step   24/45  epoch 1.60  train_loss 0.1360  lr 9.63e-05  peak VRAM 3.13 GB   18.6 min (ETA 16.3 min)
+step   25/45  epoch 1.67  train_loss 0.3355  lr 8.91e-05  peak VRAM 3.13 GB   19.3 min (ETA 15.4 min)
+step   26/45  epoch 1.73  train_loss 0.5108  lr 8.18e-05  peak VRAM 3.13 GB   20.1 min (ETA 14.7 min)
+step   27/45  epoch 1.80  train_loss 0.3718  lr 7.47e-05  peak VRAM 3.13 GB   21.1 min (ETA 14.0 min)
+step   28/45  epoch 1.87  train_loss 0.2511  lr 6.77e-05  peak VRAM 3.13 GB   21.9 min (ETA 13.3 min)
+step   29/45  epoch 1.93  train_loss 0.3162  lr 6.09e-05  peak VRAM 3.13 GB   22.8 min (ETA 12.6 min)
+step   30/45  epoch 2.00  train_loss 0.1365  lr 5.43e-05  peak VRAM 3.13 GB   23.7 min (ETA 11.8 min)  val_loss 0.5011  [saved best]
+step   31/45  epoch 2.07  train_loss 0.2798  lr 4.79e-05  peak VRAM 3.13 GB   24.8 min (ETA 11.2 min)
+step   32/45  epoch 2.13  train_loss 0.1699  lr 4.18e-05  peak VRAM 3.13 GB   25.5 min (ETA 10.4 min)
+step   33/45  epoch 2.20  train_loss 0.1538  lr 3.60e-05  peak VRAM 3.13 GB   26.4 min (ETA  9.6 min)
+step   34/45  epoch 2.27  train_loss 0.1242  lr 3.06e-05  peak VRAM 3.13 GB   27.1 min (ETA  8.8 min)
+step   35/45  epoch 2.33  train_loss 0.3029  lr 2.55e-05  peak VRAM 3.13 GB   27.9 min (ETA  8.0 min)
+step   36/45  epoch 2.40  train_loss 0.1544  lr 2.09e-05  peak VRAM 3.13 GB   28.9 min (ETA  7.2 min)
+step   37/45  epoch 2.47  train_loss 0.0891  lr 1.66e-05  peak VRAM 3.13 GB   29.7 min (ETA  6.4 min)
+step   38/45  epoch 2.53  train_loss 0.2576  lr 1.28e-05  peak VRAM 3.13 GB   30.5 min (ETA  5.6 min)
+step   39/45  epoch 2.60  train_loss 0.2040  lr 9.46e-06  peak VRAM 3.13 GB   31.3 min (ETA  4.8 min)
+step   40/45  epoch 2.67  train_loss 0.2124  lr 6.60e-06  peak VRAM 3.13 GB   32.2 min (ETA  4.0 min)  val_loss 0.5042
+step   41/45  epoch 2.73  train_loss 0.1879  lr 4.24e-06  peak VRAM 3.13 GB   33.3 min (ETA  3.2 min)
+step   42/45  epoch 2.80  train_loss 0.2752  lr 2.39e-06  peak VRAM 3.13 GB   34.2 min (ETA  2.4 min)
+step   43/45  epoch 2.87  train_loss 0.2536  lr 1.07e-06  peak VRAM 3.13 GB   35.0 min (ETA  1.6 min)
+step   44/45  epoch 2.93  train_loss 0.1933  lr 2.67e-07  peak VRAM 3.13 GB   35.8 min (ETA  0.8 min)
+step   45/45  epoch 3.00  train_loss 0.1197  lr 0.00e+00  peak VRAM 3.13 GB   36.6 min (ETA  0.0 min)  val_loss 0.5041
+Loss curve saved to C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\output\loss_curve.png
+
+==============================================================================
+  Step 3 done: adapter saved to peft\output\jarvis-f1-lora
+==============================================================================
+{
+  "base_model": "Qwen/Qwen2.5-3B-Instruct",
+  "rank": 16,
+  "alpha": 32,
+  "dropout": 0.05,
+  "lr": 0.0002,
+  "epochs": 3,
+  "train_examples": 115,
+  "val_examples": 11,
+  "max_len": 2048,
+  "val_loss_before": 0.9537,
+  "best_val_loss": 0.5011,
+  "oom_skipped": 0,
+  "peak_vram_gb": 3.13,
+  "minutes": 36.9,
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU"
+}
+[0m

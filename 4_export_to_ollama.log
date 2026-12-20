@@ -1,0 +1,106 @@
+
+===== 4_export_to_ollama started 2026-12-20 06:13:57 (log: peft\logs\4_export_to_ollama.log) =====
+
+==============================================================================
+  Step 4/5  Merge the adapter and register it in Ollama as 'jarvis-f1'
+==============================================================================
+  (background) pulling qwen2.5:3b for step 5 ...
+Loading Qwen/Qwen2.5-3B-Instruct in fp16 on the CPU and merging jarvis-f1-lora ...
+Loading weights:   0%|                                                                         | 0/434 [00:00<?, ?it/s]Loading weights:   6%|███▌                                                            | 24/434 [00:00<00:04, 85.56it/s]Loading weights:   8%|█████                                                           | 34/434 [00:00<00:05, 78.57it/s]Loading weights:  10%|██████▏                                                         | 42/434 [00:00<00:07, 50.79it/s]Loading weights:  11%|███████                                                         | 48/434 [00:00<00:10, 38.21it/s]Loading weights:  14%|████████▋                                                       | 59/434 [00:01<00:10, 35.13it/s]Loading weights:  15%|█████████▌                                                      | 65/434 [00:01<00:10, 36.25it/s]Loading weights:  16%|██████████▏                                                     | 69/434 [00:01<00:10, 36.46it/s]Loading weights:  17%|██████████▊                                                     | 73/434 [00:01<00:10, 34.87it/s]Loading weights:  19%|███████████▉                                                    | 81/434 [00:01<00:08, 42.07it/s]Loading weights:  20%|████████████▋                                                   | 86/434 [00:02<00:09, 35.44it/s]Loading weights:  21%|█████████████▎                                                  | 90/434 [00:02<00:10, 34.30it/s]Loading weights:  22%|█████████████▊                                                  | 94/434 [00:02<00:11, 28.79it/s]Loading weights:  25%|███████████████▌                                               | 107/434 [00:02<00:10, 30.62it/s]Loading weights:  27%|█████████████████▏                                             | 118/434 [00:02<00:07, 41.47it/s]Loading weights:  29%|██████████████████                                             | 124/434 [00:03<00:08, 35.65it/s]Loading weights:  30%|██████████████████▋                                            | 129/434 [00:03<00:08, 37.35it/s]Loading weights:  31%|███████████████████▍                                           | 134/434 [00:03<00:08, 33.38it/s]Loading weights:  32%|████████████████████                                           | 138/434 [00:03<00:11, 24.83it/s]Loading weights:  35%|██████████████████████▎                                        | 154/434 [00:04<00:07, 37.45it/s]Loading weights:  37%|███████████████████████                                        | 159/434 [00:04<00:07, 37.08it/s]Loading weights:  38%|███████████████████████▉                                       | 165/434 [00:04<00:06, 38.84it/s]Loading weights:  39%|████████████████████████▋                                      | 170/434 [00:04<00:08, 32.58it/s]Loading weights:  41%|█████████████████████████▉                                     | 179/434 [00:04<00:08, 29.83it/s]Loading weights:  44%|███████████████████████████▋                                   | 191/434 [00:05<00:05, 41.09it/s]Loading weights:  45%|████████████████████████████▍                                  | 196/434 [00:05<00:07, 33.49it/s]Loading weights:  46%|█████████████████████████████▏                                 | 201/434 [00:05<00:07, 30.87it/s]Loading weights:  47%|█████████████████████████████▊                                 | 205/434 [00:05<00:07, 31.71it/s]Loading weights:  49%|███████████████████████████████                                | 214/434 [00:05<00:05, 39.73it/s]Loading weights:  50%|███████████████████████████████▊                               | 219/434 [00:05<00:06, 34.77it/s]Loading weights:  52%|████████████████████████████████▊                              | 226/434 [00:06<00:05, 37.88it/s]Loading weights:  53%|█████████████████████████████████▌                             | 231/434 [00:06<00:06, 31.87it/s]Loading weights:  55%|██████████████████████████████████▍                            | 237/434 [00:06<00:06, 29.68it/s]Loading weights:  56%|██████████████████████████████████▉                            | 241/434 [00:06<00:06, 30.83it/s]Loading weights:  58%|████████████████████████████████████▍                          | 251/434 [00:07<00:06, 28.44it/s]Loading weights:  59%|█████████████████████████████████████▎                         | 257/434 [00:07<00:07, 25.25it/s]Loading weights:  60%|█████████████████████████████████████▋                         | 260/434 [00:07<00:06, 25.46it/s]Loading weights:  63%|███████████████████████████████████████▋                       | 273/434 [00:07<00:04, 35.00it/s]Loading weights:  64%|████████████████████████████████████████▏                      | 277/434 [00:07<00:04, 34.56it/s]Loading weights:  66%|█████████████████████████████████████████▋                     | 287/434 [00:08<00:04, 33.30it/s]Loading weights:  69%|███████████████████████████████████████████▎                   | 298/434 [00:08<00:04, 31.96it/s]Loading weights:  71%|█████████████████████████████████████████████                  | 310/434 [00:08<00:03, 40.52it/s]Loading weights:  73%|█████████████████████████████████████████████▋                 | 315/434 [00:08<00:03, 35.76it/s]Loading weights:  74%|██████████████████████████████████████████████▋                | 322/434 [00:09<00:03, 34.07it/s]Loading weights:  75%|███████████████████████████████████████████████▎               | 326/434 [00:09<00:03, 34.14it/s]Loading weights:  77%|████████████████████████████████████████████████▍              | 334/434 [00:09<00:02, 38.89it/s]Loading weights:  78%|█████████████████████████████████████████████████▏             | 339/434 [00:09<00:03, 31.20it/s]Loading weights:  80%|██████████████████████████████████████████████████▏            | 346/434 [00:09<00:02, 34.44it/s]Loading weights:  81%|██████████████████████████████████████████████████▊            | 350/434 [00:10<00:02, 28.90it/s]Loading weights:  82%|███████████████████████████████████████████████████▊           | 357/434 [00:10<00:02, 32.89it/s]Loading weights:  83%|████████████████████████████████████████████████████▍          | 361/434 [00:10<00:03, 23.19it/s]Loading weights:  85%|█████████████████████████████████████████████████████▊         | 371/434 [00:10<00:01, 31.93it/s]Loading weights:  86%|██████████████████████████████████████████████████████▍        | 375/434 [00:10<00:02, 26.20it/s]Loading weights:  88%|███████████████████████████████████████████████████████▌       | 383/434 [00:11<00:02, 24.70it/s]Loading weights:  91%|█████████████████████████████████████████████████████████      | 393/434 [00:11<00:01, 27.20it/s]Loading weights:  91%|█████████████████████████████████████████████████████████▍     | 396/434 [00:11<00:01, 25.72it/s]Loading weights:  93%|██████████████████████████████████████████████████████████▋    | 404/434 [00:12<00:01, 28.40it/s]Loading weights:  94%|███████████████████████████████████████████████████████████    | 407/434 [00:12<00:00, 28.08it/s]Loading weights:  97%|████████████████████████████████████████████████████████████▊  | 419/434 [00:12<00:00, 40.08it/s]Loading weights:  98%|█████████████████████████████████████████████████████████████▌ | 424/434 [00:12<00:00, 31.83it/s]Loading weights: 100%|███████████████████████████████████████████████████████████████| 434/434 [00:12<00:00, 34.45it/s]
+W1220 06:14:30.741000 26736 .venv\Lib\site-packages\torch\utils\flop_counter.py:113] triton not found; flop counting will not work for triton kernels
+Writing model shards:   0%|                                                                      | 0/4 [00:00<?, ?it/s]Writing model shards:  25%|███████████████▌                                              | 1/4 [00:16<00:48, 16.26s/it]Writing model shards:  50%|███████████████████████████████                               | 2/4 [00:25<00:24, 12.33s/it]Writing model shards:  75%|██████████████████████████████████████████████▌               | 3/4 [00:33<00:10, 10.01s/it]Writing model shards: 100%|██████████████████████████████████████████████████████████████| 4/4 [00:34<00:00,  6.58s/it]Writing model shards: 100%|██████████████████████████████████████████████████████████████| 4/4 [00:34<00:00,  8.60s/it]
+Merged model saved to C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\output\merged
+> C:\Users\ibrahim kamal\AppData\Local\Programs\Ollama\ollama.EXE create jarvis-f1 -q q4_K_M -f C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\output\Modelfile   (importing + quantising, a few minutes)
+[X] `ollama create` failed (see above). Update Ollama (Qwen2 safetensors import needs a recent version) and re-run, or convert C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\output\merged to GGUF with llama.cpp's convert_hf_to_gguf.py.
+
+===== 4_export_to_ollama started 2026-12-20 06:16:35 (log: peft\logs\4_export_to_ollama.log) =====
+
+==============================================================================
+  Step 4/5  Merge the adapter and register it in Ollama as 'jarvis-f1'
+==============================================================================
+  (background) pulling qwen2.5:3b for step 5 ...
+Re-using the merged model already in C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\output\merged
+> C:\Users\ibrahim kamal\AppData\Local\Programs\Ollama\ollama.EXE create jarvis-f1 -q q4_K_M -f C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\output\Modelfile   (importing + quantising, a few minutes)
+  [?2026h[?25l[1G[?25h[?2026l
+  Error: unsupported --quantize "q4_K_M": supported types are int4, int8, nvfp4, mxfp4, mxfp8
+> C:\Users\ibrahim kamal\AppData\Local\Programs\Ollama\ollama.EXE create jarvis-f1 -q int4 -f C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\output\Modelfile   (importing + quantising, a few minutes)
+  [?2026h[?25l[1Gimporting safetensors model [K[?25h[?2026l
+  Error: unsupported MLX architecture: model "Qwen2ForCausalLM"
+[X] `ollama create` failed (see above).
+  (background) qwen2.5:3b ready
+  (background) qwen2.5:3b ready
+[0m[0m
+===== 4_export_to_ollama started 2026-12-20 07:43:22 (log: peft\logs\4_export_to_ollama.log) =====
+
+==============================================================================
+  Step 4/5  Register the fine-tuned model in Ollama as 'jarvis-f1' (adapter route)
+==============================================================================
+Downloading llama.cpp converter scripts from GitHub ...
+> C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\.venv\Scripts\python.exe -m pip install --quiet C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\tools\llama.cpp\gguf-py
+Downloading bytes:                                                                                 |  0.00B            
+Reconstructing (incomplete total...): |                                                   |  0.00B /  0.00B            [A
+
+Fetching 7 files:   0%|                                                                          | 0/7 [00:00<?, ?it/s][A[AFetching 7 files: 100%|████████████████████████████████████████████████████████████████| 7/7 [00:00<00:00, 1768.79it/s]
+Download complete:                                                                                 |  0.00B            
+Reconstruction complete: |                                                                |  0.00B /  0.00B            [A> C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\.venv\Scripts\python.exe C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\tools\llama.cpp\convert_lora_to_gguf.py --outtype f16 --outfile C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\output\jarvis-f1-lora.gguf --base C:\Users\ibrahim kamal\.cache\huggingface\hub\models--Qwen--Qwen2.5-3B-Instruct\snapshots\aa8e72537993ba99e69dfaafa59ed015b17504d1 C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\output\jarvis-f1-lora
+[X] LoRA -> GGUF conversion failed (see above).
+[0mDownload complete:                                                                                 |  0.00B            
+Reconstruction complete: |                                                                |  0.00B /  0.00B            
+
+===== 4_export_to_ollama started 2026-12-20 07:45:57 (log: peft\logs\4_export_to_ollama.log) =====
+
+==============================================================================
+  Step 4/5  Register the fine-tuned model in Ollama as 'jarvis-f1' (adapter route)
+==============================================================================
+Downloading llama.cpp converter scripts from GitHub ...
+> C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\.venv\Scripts\python.exe -m pip install --quiet C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\tools\llama.cpp\gguf-py
+Downloading bytes:                                                                                 |  0.00B            
+Reconstructing (incomplete total...): |                                                   |  0.00B /  0.00B            [A
+
+Fetching 7 files:   0%|                                                                          | 0/7 [00:00<?, ?it/s][A[AFetching 7 files: 100%|████████████████████████████████████████████████████████████████| 7/7 [00:00<00:00, 1441.91it/s]
+Download complete:                                                                                 |  0.00B            
+Reconstruction complete: |                                                                |  0.00B /  0.00B            [A> C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\.venv\Scripts\python.exe C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\tools\llama.cpp\convert_lora_to_gguf.py --outtype f16 --outfile C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\output\jarvis-f1-lora.gguf --base C:\Users\ibrahim kamal\.cache\huggingface\hub\models--Qwen--Qwen2.5-3B-Instruct\snapshots\aa8e72537993ba99e69dfaafa59ed015b17504d1 C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\output\jarvis-f1-lora
+GGUF adapter: C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\output\jarvis-f1-lora.gguf (57 MB)
+> C:\Users\ibrahim kamal\AppData\Local\Programs\Ollama\ollama.EXE create jarvis-f1 -f C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\output\Modelfile
+[X] `ollama create` failed (see above).
+[0mDownload complete:                                                                                 |  0.00B            
+Reconstruction complete: |                                                                |  0.00B /  0.00B            
+
+===== 4_export_to_ollama started 2026-12-20 07:48:31 (log: peft\logs\4_export_to_ollama.log) =====
+
+==============================================================================
+  Step 4/5  Register the fine-tuned model in Ollama as 'jarvis-f1' (gguf route)
+==============================================================================
+Re-using the merged model in C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\output\merged
+> C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\.venv\Scripts\python.exe -m pip install --quiet C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\tools\llama.cpp\gguf-py
+> C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\.venv\Scripts\python.exe C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\tools\llama.cpp\convert_hf_to_gguf.py C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\output\merged --outtype f16 --outfile C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\output\jarvis-f1-f16.gguf
+[X] HF -> GGUF conversion failed (see above).
+
+===== 4_export_to_ollama started 2026-12-20 07:50:31 (log: peft\logs\4_export_to_ollama.log) =====
+
+==============================================================================
+  Step 4/5  Register the fine-tuned model in Ollama as 'jarvis-f1' (gguf route)
+==============================================================================
+Re-using the merged model in C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\output\merged
+> C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\.venv\Scripts\python.exe -m pip install --quiet C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\tools\llama.cpp\gguf-py sentencepiece protobuf
+> C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\.venv\Scripts\python.exe C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\tools\llama.cpp\convert_hf_to_gguf.py C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\output\merged --outtype f16 --outfile C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\output\jarvis-f1-f16.part
+GGUF: jarvis-f1-f16.gguf (5.75 GB)
+> C:\Users\ibrahim kamal\AppData\Local\Programs\Ollama\ollama.EXE create jarvis-f1 -f C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\output\Modelfile -q q4_K_M
+  [?2026h[?25l[1G[?25h[?2026l
+  Error: create-time quantization is only supported for safetensors imports; quantize GGUF models before importing
+  -> trying the next option
+> C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\.venv\Scripts\python.exe C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\tools\llama.cpp\convert_hf_to_gguf.py C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\output\merged --outtype q8_0 --outfile C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\output\jarvis-f1-q8_0.part
+GGUF: jarvis-f1-q8_0.gguf (3.06 GB)
+> C:\Users\ibrahim kamal\AppData\Local\Programs\Ollama\ollama.EXE create jarvis-f1 -f C:\Users\ibrahim kamal\Desktop\jarvis-f1-agentic-rag\jarvis-f1-agentic-rag\peft\output\Modelfile
+  creating new layer sha256:a969529bb19f4d4a13c3533ae8849f8ac66ef098699c19ae5cf3da3588d6c6a7 [K
+  writing manifest [K
+  success [K[?25h[?2026l
+[OK] created jarvis-f1 from jarvis-f1-q8_0.gguf
+
+Quick test:
+I am Qwen, an artificial intelligence designed to assist with information and tasks.
+(temporary merged model and GGUF deleted: Ollama keeps its own copy; the adapter stays in peft/output/jarvis-f1-lora)
+
+==============================================================================
+  Step 4 done: Ollama model 'jarvis-f1' is ready (run_jarvis.bat -> option 3)
+==============================================================================
