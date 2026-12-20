@@ -1,0 +1,114 @@
+# JARVIS knowledge-base sources.
+# Edit this file to add or remove documents, then run:
+#   python -m scripts.download_corpus      (download everything)
+#   python -m src.ingestion.ingest         (re-build the 4 vector collections)
+#
+# Every document goes into one or more of the four collections the router can pick:
+#   fia_rules      - sporting, technical and financial regulations
+#   teams_drivers  - teams, drivers, champions, current grid
+#   history        - seasons, championships, records, famous moments
+#   cars_circuits  - car technology, power units, tyres, circuits, race weekend format
+
+season: 2026
+
+# ---------------------------------------------------------------------------
+# 1. FIA Formula 1 Regulations (PDF). The downloader reads the category page
+#    (and its ?page=N pages), keeps "FIA <season> F1 Regulations - Section X"
+#    documents and downloads the LATEST issue of each section listed below.
+#    Issue number + issue date are stored as metadata and shown in citations.
+# ---------------------------------------------------------------------------
+fia:
+  category_url: https://www.fia.com/regulation/category/110
+  max_pages: 10                  # how many ?page=N listing pages to scan at most
+  collection: fia_rules
+  sections:
+    A: General Provisions
+    B: Sporting
+    C: Technical
+    D: Financial - F1 Teams
+    E: Financial - Power Unit Manufacturers
+    # F: Operational             # also published for 2026; uncomment to include it
+
+# ---------------------------------------------------------------------------
+# 2. English Wikipedia articles, fetched with the MediaWiki API (action=parse),
+#    not a dump. Keys are collections; an article may be listed under several
+#    collections (it is downloaded once and indexed in each).
+#    An entry is either a title, or {title: ..., max_chars: ...} to override the
+#    size cap for that article. Titles follow redirects, so "Max Verstappen" or
+#    "Verstappen" both work, but the exact article title is safest.
+# ---------------------------------------------------------------------------
+wikipedia:
+  api_url: https://en.wikipedia.org/w/api.php
+  # Wikimedia asks API clients to identify themselves. Put a team e-mail here.
+  user_agent: "JARVIS-F1-RAG/1.0 (university course project; contact: jarvis-team@example.com)"
+  max_chars: 45000               # default cap per article (~15 pages) to keep the corpus small
+  skip_sections:                 # sections dropped entirely (no facts, only links)
+    - References
+    - Notes
+    - Footnotes
+    - Citations
+    - Sources
+    - Bibliography
+    - Further reading
+    - External links
+    - See also
+    - Explanatory notes
+  # "{season}" is replaced with the season above.
+  articles:
+    history:
+      - Formula One
+      - History of Formula One
+      - {title: "{season} Formula One World Championship", max_chars: 90000}
+      - {title: List of Formula One World Drivers' Champions, max_chars: 90000}
+      - {title: List of Formula One World Constructors' Champions, max_chars: 60000}
+      - {title: List of Formula One driver records, max_chars: 120000}
+
+    cars_circuits:
+      - Formula One
+      - Formula One car
+      - Formula One engines
+      - {title: List of Formula One circuits, max_chars: 60000}
+
+    fia_rules:
+      # Readable summary of the rules and how they evolved (the PDFs are the authority).
+      - Formula One regulations
+
+    teams_drivers:
+      - {title: "{season} Formula One World Championship", max_chars: 90000}
+      - {title: List of Formula One World Drivers' Champions, max_chars: 90000}
+      - {title: List of Formula One World Constructors' Champions, max_chars: 60000}
+      # ---- 2026 teams (11) ----
+      - McLaren
+      - Scuderia Ferrari
+      - Red Bull Racing
+      - Mercedes-Benz in Formula One
+      - Aston Martin in Formula One
+      - Alpine F1 Team
+      - Williams Racing
+      - Racing Bulls
+      - Haas F1 Team
+      - Audi in Formula One
+      - Cadillac in Formula One
+      # ---- 2026 race drivers (22) ----
+      - Lando Norris
+      - Oscar Piastri
+      - Charles Leclerc
+      - Lewis Hamilton
+      - Max Verstappen
+      - Isack Hadjar
+      - George Russell (racing driver)
+      - Andrea Kimi Antonelli
+      - Fernando Alonso
+      - Lance Stroll
+      - Pierre Gasly
+      - Franco Colapinto
+      - Alexander Albon
+      - Carlos Sainz Jr.
+      - Liam Lawson
+      - Arvid Lindblad
+      - Esteban Ocon
+      - Oliver Bearman
+      - Nico Hülkenberg
+      - Gabriel Bortoleto
+      - Sergio Pérez
+      - Valtteri Bottas
