@@ -1,0 +1,46 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	router(router)
+	clarify(clarify)
+	plan_queries(plan_queries)
+	retrieve(retrieve)
+	grade_documents(grade_documents)
+	rewrite(rewrite)
+	generate(generate)
+	check_answer(check_answer)
+	review(review)
+	finalize(finalize)
+	general(general)
+	refuse(refuse)
+	give_up(give_up)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> router;
+	check_answer -.-> finalize;
+	check_answer -.-> review;
+	check_answer -.-> rewrite;
+	clarify --> plan_queries;
+	generate --> check_answer;
+	grade_documents -.-> generate;
+	grade_documents -.-> give_up;
+	grade_documents -.-> rewrite;
+	plan_queries --> retrieve;
+	retrieve --> grade_documents;
+	review -. &nbsp;end&nbsp; .-> __end__;
+	review -.-> generate;
+	rewrite --> retrieve;
+	router -.-> clarify;
+	router -.-> general;
+	router -.-> plan_queries;
+	router -.-> refuse;
+	finalize --> __end__;
+	general --> __end__;
+	give_up --> __end__;
+	refuse --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc
