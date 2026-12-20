@@ -1,0 +1,17 @@
+{
+  "base_model": "Qwen/Qwen2.5-3B-Instruct",
+  "rank": 16,
+  "alpha": 32,
+  "dropout": 0.05,
+  "lr": 0.0002,
+  "epochs": 3,
+  "train_examples": 115,
+  "val_examples": 11,
+  "max_len": 2048,
+  "val_loss_before": 0.9537,
+  "best_val_loss": 0.5011,
+  "oom_skipped": 0,
+  "peak_vram_gb": 3.13,
+  "minutes": 36.9,
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU"
+}
