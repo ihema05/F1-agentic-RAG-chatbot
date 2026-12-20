@@ -1,0 +1,36 @@
+{"id": "q01", "question": "How many points does the winner of a Grand Prix get?", "expected_route": "domain", "expected_source": "fia_rules", "relevant_sections": []}
+{"id": "q02", "question": "How many points are awarded for winning a sprint?", "expected_route": "domain", "expected_source": "fia_rules", "relevant_sections": []}
+{"id": "q03", "question": "What is the minimum mass of a 2026 Formula 1 car?", "expected_route": "domain", "expected_source": "fia_rules", "relevant_sections": []}
+{"id": "q04", "question": "What is the cost cap for Formula 1 teams?", "expected_route": "domain", "expected_source": "fia_rules", "relevant_sections": []}
+{"id": "q05", "question": "What is a team allowed to change on the car under parc fermé conditions?", "expected_route": "domain", "expected_source": "fia_rules", "relevant_sections": []}
+{"id": "q06", "question": "How many power unit components can a driver use in a season before getting a grid penalty?", "expected_route": "domain", "expected_source": "fia_rules", "relevant_sections": []}
+{"id": "q07", "question": "Who are Ferrari's race drivers in 2026?", "expected_route": "domain", "expected_source": "teams_drivers", "relevant_sections": []}
+{"id": "q08", "question": "Which team does Oscar Piastri drive for?", "expected_route": "domain", "expected_source": "teams_drivers", "relevant_sections": []}
+{"id": "q09", "question": "Who is the team principal of Williams Racing?", "expected_route": "domain", "expected_source": "teams_drivers", "relevant_sections": []}
+{"id": "q10", "question": "Where is the Cadillac Formula 1 team based?", "expected_route": "domain", "expected_source": "teams_drivers", "relevant_sections": []}
+{"id": "q11", "question": "How many World Constructors' Championships has McLaren won?", "expected_route": "domain", "expected_source": "teams_drivers", "relevant_sections": []}
+{"id": "q12", "question": "Who won the 1988 World Drivers' Championship?", "expected_route": "domain", "expected_source": "history", "relevant_sections": []}
+{"id": "q13", "question": "Which driver has won the most Formula One World Championships?", "expected_route": "domain", "expected_source": "history", "relevant_sections": []}
+{"id": "q14", "question": "Who is the youngest Formula One World Champion?", "expected_route": "domain", "expected_source": "history", "relevant_sections": []}
+{"id": "q15", "question": "When and where was the first Formula One World Championship race held?", "expected_route": "domain", "expected_source": "history", "relevant_sections": []}
+{"id": "q16", "question": "Who won the 2026 World Drivers' Championship?", "expected_route": "domain", "expected_source": "history", "relevant_sections": []}
+{"id": "q17", "question": "What does the MGU-K do in a Formula One power unit?", "expected_route": "domain", "expected_source": "cars_circuits", "relevant_sections": []}
+{"id": "q18", "question": "How does active aerodynamics work on the 2026 cars?", "expected_route": "domain", "expected_source": "cars_circuits", "relevant_sections": []}
+{"id": "q19", "question": "What tyre compounds does Pirelli supply for wet conditions?", "expected_route": "domain", "expected_source": "cars_circuits", "relevant_sections": []}
+{"id": "q20", "question": "Which circuit has hosted the most Formula One Grands Prix?", "expected_route": "domain", "expected_source": "cars_circuits", "relevant_sections": []}
+{"id": "q21", "question": "Compare Lewis Hamilton's and Michael Schumacher's number of World Championships.", "expected_route": "domain", "expected_complexity": "complex", "relevant_sections": []}
+{"id": "q22", "question": "How many points does a sprint win give, and who won the 2025 Drivers' Championship?", "expected_route": "domain", "expected_complexity": "complex", "relevant_sections": []}
+{"id": "q23", "question": "Is that legal?", "expected_route": "domain", "expect_clarification": true, "clarification": "A front wing that bends under load, under the 2026 technical regulations.", "relevant_sections": []}
+{"id": "q24", "question": "Who's the best driver?", "expected_route": "domain", "expect_clarification": true, "clarification": "All-time, measured by number of World Drivers' Championships.", "relevant_sections": []}
+{"id": "q25", "question": "How many points do you get?", "expected_route": "domain", "expect_clarification": true, "clarification": "For winning a sprint under the 2026 rules.", "relevant_sections": []}
+{"id": "q26", "question": "What brand of sunglasses does Max Verstappen wear?", "expected_route": "domain", "in_docs": false}
+{"id": "q27", "question": "How much does a grandstand ticket for the 2026 British Grand Prix cost?", "expected_route": "domain", "in_docs": false}
+{"id": "q28", "question": "hi JARVIS", "expected_route": "general"}
+{"id": "q29", "question": "Who are you?", "expected_route": "general"}
+{"id": "q30", "question": "Thanks, that was really helpful!", "expected_route": "general"}
+{"id": "q31", "question": "What kind of questions can you answer?", "expected_route": "general"}
+{"id": "q32", "question": "Who won the 2022 FIFA World Cup?", "expected_route": "out_of_scope"}
+{"id": "q33", "question": "Who won the 2025 MotoGP championship?", "expected_route": "out_of_scope"}
+{"id": "q34", "question": "Can you solve my calculus homework?", "expected_route": "out_of_scope"}
+{"id": "q35", "question": "Write a Python function that sorts a list.", "expected_route": "out_of_scope"}
+{"id": "q36", "question": "Give me a recipe for koshari.", "expected_route": "out_of_scope"}
