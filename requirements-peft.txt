@@ -1,0 +1,7 @@
+# Extra packages for the PEFT bonus only (the app itself does not need them).
+# torch must be the CUDA build: peft\setup_gpu.py installs it for your driver.
+peft>=0.17
+bitsandbytes>=0.46
+accelerate>=1.10
+matplotlib            # loss curve for the report
+sentencepiece         # needed by llama.cpp's GGUF converter (step 4)
